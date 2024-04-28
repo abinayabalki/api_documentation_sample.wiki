@@ -24,3 +24,4 @@ why did i connect to this api?
 to use its functionality?
 what u can do with this particular API
 
+`Get`
